@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscaí</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="marca marca-topo">Busca<span>í</span></span>
+    <span id="selo" class="selo" hidden>Modo simulado</span>
+    <button id="nova" type="button" class="secundario" hidden>Nova conversa</button>
+  </header>
+
+  <main>
+    <div class="abertura">
+      <h1 class="marca">Busca<span>í</span></h1>
+      <p>Pergunte e converse.</p>
+    </div>
+
+    <div id="conversa" aria-live="polite"></div>
+  </main>
+
+  <div class="rodape">
+    <p id="aviso" class="aviso" role="alert" hidden></p>
+
+    <form id="formulario">
+      <label for="pergunta" class="oculto">Sua pergunta</label>
+      <textarea id="pergunta" rows="1" maxlength="1000" placeholder="Pergunte algo" autofocus></textarea>
+      <button id="enviar" type="submit" disabled>Perguntar</button>
+    </form>
+
+    <p id="contador" class="contador"></p>
+
+    <div class="sugestoes">
+      <button type="button">Explique o que é uma API REST</button>
+      <button type="button">Sugira um roteiro de estudos de JavaScript</button>
+      <button type="button">Qual a diferença entre Git e GitHub?</button>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
